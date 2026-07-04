@@ -118,6 +118,7 @@
     display: grid;
     place-items: center;
     flex: 0 0 auto;
+    padding: 6px; 
 }
 
 .track-status.created .track-status-icon {
